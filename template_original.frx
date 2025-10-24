@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report ScriptLanguage="CSharp" ReportInfo.Created="10/24/2025 14:15:11" ReportInfo.Modified="10/24/2025 14:15:11" ReportInfo.CreatorVersion="2025.2.4.0">
+  <Dictionary>
+    <JsonDataSourceConnection Name="Connection" ConnectionString="rijcmlqpT2elwvy5+dAbFo8CX6yxDR0nq8mODQHJjmsBweRN+ix3Bt5QiIubuna5KpRPvPcS0oF9g49qUR/ouvEjHOCoe2yZ7ThvMC777fAQCS7pnVIf4ZN6WSXhJy6CZXsfZhielE7mEofjy+otbxnB3FsAiyFI2WBArlZ2CJg2g4LKQ3GKeWgKk6xCId/cFMIzyjusbQAK+6llu4UPeoj8NkOFldYWTH+pXHEX94kbWWFjVV3uck9yh7dEIREa+3Nt1+YKlUx4ga2OSvCEVmA9USsyHDs/FfFz2DhLyS7fCaaw6EBYsXFPUZnxNR6+mu8oMgD+keVI0MmLjW7OcZzyVsuB9RyhsCSUwq5W316K2b06aOO7KrGj9+dNdT+gao3PMTYzET1gQIlSRviL+hcSjWOeXjBT8fh9gw2fncxv46YfqZKaaTD2Wvedc8jp+Fq9NBOjH/+WOu+cVYcY42jl5XvR0w9Vb241tSkM34iCZ/jFiUZt+hFywOOPGutL6BiocOA3NkT+W75jyJOLvQ18Vmd7bO8QyFocM8XG+iQdgmefMEvw9p8EXBHnyRGz6j28SNqXQDjqFzwFR4WoCKMH0Z7n4pqh2mrLeEO47kz4ph6Ks3Kz3ivwQ8Uohb4ta+7yGTD7JTTGq6k2hm5+xFK9xewONSB+5AXJEbODjsgF8RJK/dJK2niggy2nj+fY7Mzw8YPSu0/rjMSFaRTe0kjOH+Viym8o0UnSmDpR4k2SU2CrKsK4yvTjX24C7eF/BU6YmYAcFsTh4XQWuMFrAB3yLAD9MqtYbx875ZTVxDEFe3b2p0vv1G5rLbtVFGeBUxV7+r+Ffv6APzHrfvyPoQG4Fo634KXRJYcyHEns5pdZKsxMD0L16eQdASrWRYKIJwTcO5OHrwYlGdUq0jAHULDOPrwECYQMhQD3W7IjyhLDhpcrSSi2Z1IFsazW9+t2CzizIiw8jNGZXsOHBsW8c18cIxz7g==">
+      <JsonTableDataSource Name="JSON" DataType="FastReport.Utils.Json.JsonArray" Enabled="true" TableName="JSON">
+        <Column Name="index" DataType="System.Int32"/>
+        <Column Name="item" DataType="FastReport.JsonBase">
+          <Column Name="ID" DataType="System.Int32"/>
+          <Column Name="InventoryID" DataType="System.String"/>
+          <Column Name="TransactionDate" DataType="System.String"/>
+          <Column Name="TransactionQuantity" DataType="System.String"/>
+          <Column Name="TransactionReason" DataType="System.String"/>
+          <Column Name="Remark" DataType="System.String"/>
+          <Column Name="TransactionPrice" DataType="System.Double"/>
+        </Column>
+        <Column Name="array" DataType="FastReport.JsonBase"/>
+      </JsonTableDataSource>
+    </JsonDataSourceConnection>
+  </Dictionary>
+  <ReportPage Name="Page1" Watermark.Font="Arial, 60pt">
+    <ReportTitleBand Name="ReportTitle1" Width="718.1" Height="66.15">
+      <TextObject Name="Text1" Left="18.9" Top="32.05" Width="230.5" Height="26.9" Text="[JSON.item.ID]" Font="Roboto, 10pt"/>
+      <TextObject Name="Text3" Left="500.85" Top="28.35" Width="190.5" Height="22.9" Text="[JSON.item.TransactionDate]" Font="Roboto, 10pt"/>
+    </ReportTitleBand>
+    <PageHeaderBand Name="PageHeader1" Width="718.1" Height="55.25">
+      <TextObject Name="Text2" Left="18.9" Top="28.35" Width="170.5" Height="26.9" Text="[JSON.item.InventoryID]" Font="Roboto, 10pt"/>
+    </PageHeaderBand>
+    <DataBand Name="Data1" Width="718.1" Height="94.5" DataSource="JSON">
+      <TextObject Name="Text4" Left="18.9" Top="47.25" Width="214.5" Height="26.9" Text="[JSON.item.TransactionQuantity]" Font="Roboto, 10pt"/>
+      <TextObject Name="Text5" Left="274.05" Top="47.25" Width="214.5" Height="26" Text="[JSON.item.TransactionReason]" Font="Roboto, 10pt"/>
+      <TextObject Name="Text6" Left="519.75" Top="47.25" Width="174.5" Height="22.9" Text="[JSON.item.Remark]" Font="Roboto, 10pt"/>
+    </DataBand>
+    <PageFooterBand Name="PageFooter1" Width="718.1" Height="387.45">
+      <TextObject Name="Text7" Left="18.9" Top="37.8" Width="94.5" Height="18.9" Text="[JSON.item.TransactionPrice]" Font="Roboto, 10pt"/>
+    </PageFooterBand>
+  </ReportPage>
+</Report>

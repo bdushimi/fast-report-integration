@@ -1,0 +1,8 @@
+{
+  "designTemplateId": "68fb7d21b70d893c812058c0",
+  "designTemplateName": "Transaction Template (Design)",
+  "runtimeTemplateId": "68fba482b70d893c81206097",
+  "runtimeTemplateName": "Transaction Template (Runtime)",
+  "createdAt": "2025-10-24T18:00:00.000Z",
+  "note": "Runtime template created and tested successfully with ReportParameters"
+}
